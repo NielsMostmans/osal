@@ -32,6 +32,7 @@
 #include <ctype.h>
 #include <bsp.h>
 #include <rtems.h>
+#include <rtems/bspcmdline.h>
 
 #include "pcrtems_bsp_internal.h"
 
@@ -48,7 +49,7 @@ void OS_BSP_CmdLine(void)
     const char *cmdp;
     char *      cmdi, *cmdo;
 
-    cmdlinestr = bsp_cmdline();
+    cmdlinestr = rtems_bsp_cmdline_get();
 
     /*
      * Parse command line string (passed in from bootloader)

@@ -358,3 +358,7 @@ set(OSAL_CONFIG_QUEUE_MAX_DEPTH         50
 set(OSAL_CONFIG_ADD_TASK_FLAGS              0
     CACHE STRING "Flags added to all tasks"
 )
+
+#set(RTEMS_NO_CMDLINE TRUE
+#        CACHE BOOL "Disable cmdline"
+#)
